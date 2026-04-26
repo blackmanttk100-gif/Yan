@@ -1,0 +1,6 @@
+{
+  "name": "NEXTGEN Movie Recap AI",
+  "description": "Automated Movie Recap tool with Myanmar Language support. Features Video-to-Script AI, Burmese TTS narration, and automated video synchronization.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["text-to-speech", "audio-processing", "video-editing", "transcription"]
+}
